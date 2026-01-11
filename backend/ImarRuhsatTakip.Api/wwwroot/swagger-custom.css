@@ -1,0 +1,23 @@
+.swagger-ui .topbar {
+    background-color: #004aad; /* Belediye mavisi */
+}
+
+.swagger-ui .topbar-wrapper .link span {
+    color: white;
+    font-weight: bold;
+}
+
+.swagger-ui .info h2, .swagger-ui .info h1 {
+    color: #004aad;
+}
+
+.swagger-ui .opblock-tag {
+    background-color: #004aad;
+    color: white !important;
+    border-radius: 8px;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #008000 !important;
+    border-radius: 8px;
+}
